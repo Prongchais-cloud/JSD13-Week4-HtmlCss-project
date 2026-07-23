@@ -121,7 +121,7 @@ nav {
 
 .decorationPart__left a{
     border: 1px solid black;
-    width: 300px;
+    width: 70%;
     height: 40px;
     display: inline-flex;
     justify-content: center;
@@ -148,15 +148,17 @@ nav {
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    margin: 5rem 0;
 }
 
 .category__content {
     height: 100%;
     display: flex;
     gap: 1rem;
+    overflow: hidden;
 }
 .category__content p{
-    height: 2rem;
+    height: 10%;
     display: flex;
     align-items: center;
     padding: 1rem;
@@ -167,11 +169,6 @@ nav {
     display: flex;
     flex-direction: column;
 }
-.category__content__left img{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
 
 .category__content__right {
     width: 100%;
@@ -179,16 +176,75 @@ nav {
     flex-direction: column;
 }
 
-.category__content__right img{
+.category__content__imgBox {
+    height: 90%;
+    width: 100%;
+    overflow: hidden;
+}
+.category__content__imgBox img{
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-/* footer {
+
+footer {
     display: flex;
     flex-direction: column;
     padding: 1rem 4rem;
-    background-color: aqua;
-    height: 50vh;
-} */
+    background-color: black;
+    height: auto;
+    color: white;
+}
+/* -------------------- 1200px --------------------*/
+/* -------------------- 1024px --------------------*/
+/* -------------------- 900px --------------------*/
+/* -------------------- 768px --------------------*/
+@media only screen and (max-width: 768px) {
+    .nav__bottom__right input{
+        display: none;
+    }
+}
+/* -------------------- 600px --------------------*/
+@media only screen and (max-width: 600px) {
+    .nav__bottom__left a{
+        display: none;
+    }
+}
+/* -------------------- 480px --------------------*/
+@media only screen and (max-width: 480px) {
+    .shoppingTool {
+        height: 20vh;
+    }
+    .shoppingTool a{
+        font-size: 10px;
+    }
+    .shoppingTool h2{
+        font-size: 20px;
+    }
+
+    .decorationPart {
+        height: 70vh;
+    }
+    .decorationPart h2{
+        font-size: 15px;
+    }
+    .decorationPart p{
+        font-size: 10px;
+    }
+    .decorationPart a{
+        font-size: 10px;
+    }
+}
+/* -------------------- 320px --------------------*/
+@media only screen and (max-width: 320px) {
+    .nav__top {
+        display: none;
+    }
+    .hero {
+        align-items: end;
+    }
+    .decorationPart {
+        flex-direction: column;
+    }
+}
